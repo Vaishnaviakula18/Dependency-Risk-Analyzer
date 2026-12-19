@@ -1,0 +1,18 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Editor settings (the original launch.json contains a path on your own computer)
+.vscode/
+
+# Env / secrets
+.env
+
+# Leftover upload folder from older versions
+temp/
+
+# macOS
+.DS_Store
+__MACOSX/
